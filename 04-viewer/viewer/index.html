@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valkyrie-4 · Engineering viewer</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<header><b><i></i> VALKYRIE–4</b><span>Voron 2.4 / StealthChanger V2</span>
+<a href="../../BOM_Voron24_StealthChanger_V2.xlsx" download>Download BOM</a></header>
+<main>
+<section id="stage" aria-label="Interactive 3D model"><div id="scene"></div>
+<div class="heading"><small id="mode">ASSEMBLY</small><h1 id="name">Voron 2.4 StealthChanger</h1><p id="size" aria-live="polite">Loading model…</p></div>
+<footer>Drag to orbit · Scroll to zoom · Right-drag to pan</footer></section>
+<aside><h2>Engineering inspector</h2>
+<label for="model">Model</label><select id="model"></select>
+<h3>Camera view</h3><div id="views"></div>
+<label class="check"><input id="spin" type="checkbox"> Turntable</label>
+<section id="layers"><h3>Assembly materials</h3><div id="materials"></div></section>
+<a id="download" download>Download STL</a> <a href="../../README_BUILD_GUIDE.md">Build guide</a>
+</aside></main>
+<script type="module" src="app.js"></script></body></html>

@@ -1,0 +1,63 @@
+newmtl frame_black
+Ka 0.030 0.033 0.039
+Kd 0.100 0.110 0.130
+Ks 0.25 0.25 0.25
+Ns 40
+d 1.0
+
+newmtl printed_black
+Ka 0.048 0.051 0.060
+Kd 0.160 0.170 0.200
+Ks 0.25 0.25 0.25
+Ns 40
+d 1.0
+
+newmtl voron_red
+Ka 0.246 0.042 0.048
+Kd 0.820 0.140 0.160
+Ks 0.25 0.25 0.25
+Ns 40
+d 1.0
+
+newmtl metal_silver
+Ka 0.225 0.231 0.240
+Kd 0.750 0.770 0.800
+Ks 0.25 0.25 0.25
+Ns 40
+d 1.0
+
+newmtl bed_pei
+Ka 0.054 0.060 0.069
+Kd 0.180 0.200 0.230
+Ks 0.25 0.25 0.25
+Ns 40
+d 1.0
+
+newmtl brass
+Ka 0.255 0.204 0.066
+Kd 0.850 0.680 0.220
+Ks 0.25 0.25 0.25
+Ns 40
+d 1.0
+
+newmtl pcb_green
+Ka 0.036 0.144 0.066
+Kd 0.120 0.480 0.220
+Ks 0.25 0.25 0.25
+Ns 40
+d 1.0
+
+newmtl umbilical_dark
+Ka 0.075 0.081 0.090
+Kd 0.250 0.270 0.300
+Ks 0.25 0.25 0.25
+Ns 40
+d 1.0
+
+newmtl display_blue
+Ka 0.036 0.084 0.144
+Kd 0.120 0.280 0.480
+Ks 0.25 0.25 0.25
+Ns 40
+d 1.0
+

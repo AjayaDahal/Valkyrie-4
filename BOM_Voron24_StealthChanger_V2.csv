@@ -1,0 +1,22 @@
+Category,Component,Specification / V2 Premortem Notes,Qty,Unit Cost (USD),Total (USD),Suggested Source
+Frame & Motion,2020 Extrusion Frame Kit (Extended Y),460(X) x 520(Y) x 480(Z) mm (+60 mm Y recovers full 300 mm bed),1,95.00,95.00,Misumi / LDO / Formbot
+Frame & Motion,2020 Tophat Extrusion Kit,140 mm tall tophat (total Z=620 mm) for kink-free CAN umbilicals,1,35.00,35.00,Misumi / AliExpress
+Frame & Motion,MGN12H Linear Rails (X/Y),"1x 350 mm (X), 2x 400 mm (Y) stainless w/ preload",3,22.00,66.00,AliExpress / Fabreeko
+Frame & Motion,MGN9H Linear Rails (4x Z),4x 400 mm vertical Z rails,4,16.00,64.00,AliExpress / Fabreeko
+Frame & Motion,"GT2 Belts, Pulleys & Idlers Kit",Gates 2GT 6 mm (X/Y) & 9 mm (Z) + 20T pulleys + F695 bearings,1,65.00,65.00,Formbot / West3D
+Frame & Motion,Nema 17 Stepper Motors,6x 1.8 deg 48 mm steppers (2x A/B CoreXY + 4x Z-drives),6,14.00,84.00,StepperOnline / LDO
+Bed & Heating,300x300 mm Cast Aluminum Bed + PEI,MIC-6 8 mm plate + magnetic textured PEI + 600W AC silicone heater + SSR,1,135.00,135.00,Formbot / Keenovo
+Power & Mainboard,350W 24V Power Supply (V2 Upgrade),MeanWell LRS-350-24 (required for 4x ceramic hotends peak load),1,36.00,36.00,DigiKey / Amazon
+Power & Mainboard,Printer Mainboard (8-Driver),BTT Octopus V1.1 / Pro + 6x TMC2209 drivers,1,72.00,72.00,BigTreeTech / Amazon
+Power & Mainboard,Raspberry Pi + Display (Owned),User-supplied Raspberry Pi + Display (MainsailOS + KlipperScreen),1,0.00,0.00,Already Owned
+CAN & Toolchanger,USB-to-CAN Adapter + CAN Hub,BTT U2C v2.1 + 4-port 24V/CAN distribution board (120 Ohm end term),1,38.00,38.00,BigTreeTech / AliExpress
+CAN & Toolchanger,Nudge / Sexball Calibration Probe Kit,Microswitch + steel balls + pins for automatic X/Y/Z nozzle offsets,1,20.00,20.00,West3D / AliExpress
+CAN & Toolchanger,Shuttle & Dock Hardware Pack,"12x M3 FHCS cones, M3x16 steel pins, 4x silicone nozzle-blocker pads",1,18.00,18.00,McMaster / AliExpress
+4x Toolheads,TZ-V6 2.0 Ceramic Hotend,"Bambu-style 14 mm M3 flange, ceramic heater, thermistor, brass nozzle",4,18.00,72.00,Trianglelab / AliExpress
+4x Toolheads,Sherpa Mini Extruder Hardware Kit,BMG dual-gear kit + Nema 14 36 mm pancake stepper (10T pinion),4,24.00,96.00,AliExpress / Fysetc
+4x Toolheads,BTT EBB36 v1.2 CAN Toolhead PCB,1 per head (remove 120 Ohm jumper on T0-T2; keep ON on T3),4,19.00,76.00,BigTreeTech / Amazon
+4x Toolheads,Cooling Fans (3010 + 5015),4x 3010 24V axial heatsink fans + 4x 5015 24V radial blowers,4,10.00,40.00,GDSTime / AliExpress
+4x Toolheads,Opto-Tap Tool Presence Sensors,Optical endstop boards for V2 backplate crash detection,4,5.00,20.00,AliExpress / West3D
+4x Toolheads,PTFE/Silicone CAN Umbilicals + Wire,4x 1.5 m PTFE-jacketed 4-wire CAN cables + 1.5 mm spring-steel spine,4,12.00,48.00,Igus / AliExpress
+Fasteners & Print,M3/M5 Hardware & Heat-Set Inserts,"M3x5x4 brass inserts (150x), M3/M5 SHCS assortment, M5 T-nuts",1,45.00,45.00,Amazon / AliExpress
+Fasteners & Print,ABS / ASA Structural Filament,"2 kg Voron Red + Matte Black ASA or ABS-GF (0.2 mm, 4 walls, 40%)",2,22.00,44.00,Polymaker / eSUN

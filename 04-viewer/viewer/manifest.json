@@ -1,0 +1,47 @@
+{
+  "assembly": "../../02_CAD_Master_Assembly/voron24_stealthchanger_v2_complete_assembly.obj",
+  "assemblySTL": "../../02_CAD_Master_Assembly/voron24_stealthchanger_v2_complete_assembly.stl",
+  "materials": "../../02_CAD_Master_Assembly/voron24_stealthchanger_v2_complete_assembly.mtl",
+  "parts": [
+    {
+      "label": "ABS tolerance test coupon",
+      "url": "../../01_STLs_Print_Ready_V2/00_abs_tolerance_test_coupon.stl"
+    },
+    {
+      "label": "2020 frame corner gusset",
+      "url": "../../01_STLs_Print_Ready_V2/01_2020_frame_corner_gusset.stl"
+    },
+    {
+      "label": "dock mount ooze seal V2",
+      "url": "../../01_STLs_Print_Ready_V2/02_dock_mount_ooze_seal_v2.stl"
+    },
+    {
+      "label": "EBB36 CAN umbilical anchor",
+      "url": "../../01_STLs_Print_Ready_V2/03_ebb36_can_umbilical_anchor.stl"
+    },
+    {
+      "label": "kinematic backplate V2",
+      "url": "../../01_STLs_Print_Ready_V2/04_kinematic_backplate_v2.stl"
+    },
+    {
+      "label": "TZ-V6 carrier V2",
+      "url": "../../01_STLs_Print_Ready_V2/05_tzv6_carrier_v2.stl"
+    },
+    {
+      "label": "integrated fan cowl duct",
+      "url": "../../01_STLs_Print_Ready_V2/06_integrated_fan_cowl_duct.stl"
+    },
+    {
+      "label": "Sherpa extruder plate V2",
+      "url": "../../01_STLs_Print_Ready_V2/07_sherpa_extruder_plate_v2.stl"
+    },
+    {
+      "label": "Raspberry Pi 2020 tray",
+      "url": "../../01_STLs_Print_Ready_V2/08_raspberry_pi_2020_tray.stl"
+    },
+    {
+      "label": "display 2020 universal mount",
+      "url": "../../01_STLs_Print_Ready_V2/09_display_2020_universal_mount.stl"
+    }
+  ]
+}
