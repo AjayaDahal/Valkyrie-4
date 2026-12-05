@@ -1,23 +1,144 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Valkyrie-4 · Engineering viewer</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
-<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
-</head>
-<body>
-<header><b><i></i> VALKYRIE–4</b><span>Voron 2.4 / StealthChanger V2</span>
-<a href="../../BOM_Voron24_StealthChanger_V2.xlsx" download>Download BOM</a></header>
-<main>
-<section id="stage" aria-label="Interactive 3D model"><div id="scene"></div>
-<div class="heading"><small id="mode">ASSEMBLY</small><h1 id="name">Voron 2.4 StealthChanger</h1><p id="size" aria-live="polite">Loading model…</p></div>
-<footer>Drag to orbit · Scroll to zoom · Right-drag to pan</footer></section>
-<aside><h2>Engineering inspector</h2>
-<label for="model">Model</label><select id="model"></select>
-<h3>Camera view</h3><div id="views"></div>
-<label class="check"><input id="spin" type="checkbox"> Turntable</label>
-<section id="layers"><h3>Assembly materials</h3><div id="materials"></div></section>
-<a id="download" download>Download STL</a> <a href="../../README_BUILD_GUIDE.md">Build guide</a>
-</aside></main>
-<script type="module" src="app.js"></script></body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Valkyrie-4 V2 · Engineering Viewer</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="kit/kit.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="importmap">
+      { "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="wordmark"><i></i>VALKYRIE<span>–</span>4 <b>V2</b></div>
+      <div class="titlebar" id="hdr-summary">Voron 2.4 R2 with a StealthChanger tool changer</div>
+      <div class="hdr-actions">
+        <button id="quick-labels" class="hdr-btn active" title="Toggle 3-D part callout labels">Labels: ON</button>
+        <a id="bom-link" href="../../BOM_Voron24_StealthChanger_V2.xlsx" download>Download BOM</a>
+      </div>
+    </header>
+    <main>
+      <div id="stage" aria-label="Valkyrie-4 3D viewer">
+        <div id="scene"></div>
+        <canvas id="overlay"></canvas>
+        <div id="callout-layer"></div>
+        <div class="stage-title">
+          <small id="eyebrow">VALKYRIE-4 V2 / LAYOUT MODEL</small>
+          <h1 id="stage-title">Voron 2.4 R2 with StealthChanger</h1>
+        </div>
+        <div id="dimension">Loading the model…</div>
+        <div id="plate-banner" hidden>
+          <div id="plate-banner-text"></div>
+          <div class="plate-banner-btns">
+            <a id="plate-download" class="hud-btn primary" download hidden>Download STL</a>
+            <button id="exit-plate" class="hud-btn">← Back to the assembly</button>
+          </div>
+        </div>
+        <div id="inspect-hud" hidden></div>
+        <div id="tip" hidden></div>
+        <div id="stage-foot">
+          <span id="view-label">Isometric</span>
+          <span>Drag to orbit · Right-drag to pan · Scroll to zoom · Click a part for details · ? for shortcuts</span>
+        </div>
+        <div id="media" hidden>
+          <button id="media-close" class="hud-btn primary">✕ Back to 3-D</button>
+          <article id="doc" tabindex="0"></article>
+          <div id="caption"></div>
+        </div>
+      </div>
+      <aside>
+        <div class="aside-head">
+          <div>
+            <small id="aside-status">VALKYRIE-4 / LAYOUT MODEL</small>
+            <h2>Engineering Inspector</h2>
+          </div>
+          <button id="collapse" aria-expanded="true">Hide</button>
+        </div>
+        <div id="controls">
+          <nav aria-label="Inspector tabs" id="tabs"></nav>
+
+          <section id="model">
+            <h3>Camera view</h3>
+            <div class="buttons" id="views"></div>
+            <h3>Color mode</h3>
+            <div class="buttons" id="colors"></div>
+            <h3>Assembly groups</h3>
+            <div id="legend"></div>
+            <h3>Look inside &amp; overlays</h3>
+            <label class="range">
+              Explode <output id="amount">0%</output>
+              <input type="range" id="explode" min="0" max="100" value="0" />
+            </label>
+            <label class="range">
+              Section cut
+              <select id="section-sel">
+                <option value="none">No cut</option>
+              </select>
+            </label>
+            <div class="switches">
+              <label><input type="checkbox" id="labels" checked /> Part labels</label>
+              <label title="Makes the frame and the door buffer see-through"><input type="checkbox" id="xray" /> X-ray</label>
+              <label><input type="checkbox" id="spin" /> Turntable</label>
+              <label><input type="checkbox" id="show-all-btn" checked /> All parts visible</label>
+              <label id="volume-label"><input type="checkbox" id="volume" /> Print volume</label>
+              <label id="dock-zone-label"><input type="checkbox" id="dock-zone" /> Dock zone</label>
+            </div>
+            <button class="reset" id="reset">Reset view</button>
+            <h3>Files &amp; documents</h3>
+            <div class="proj-links" id="links"></div>
+          </section>
+
+          <section id="parts" hidden>
+            <h3>Parts (<span id="part-count">0</span>)</h3>
+            <input type="search" id="filter" placeholder="Filter by name, material, printed, bought..." />
+            <div class="filter-pills" id="part-filters"></div>
+            <div id="part-list"></div>
+            <div id="detail" class="card">Click any part in the 3-D model or in the list to inspect it.</div>
+          </section>
+
+          <section id="checks" hidden>
+            <h3>Package at a glance</h3>
+            <dl id="headline-dl"></dl>
+            <h3>Package gate</h3>
+            <div id="gate-summary" class="badges"></div>
+            <p class="muted prose" id="gate-note"></p>
+            <div class="filter-pills" id="gate-filters"></div>
+            <div id="gate-list"></div>
+            <h3>Premortem findings (<span id="finding-count">0</span>)</h3>
+            <div id="verdict" class="card prose"></div>
+            <div class="filter-pills" id="finding-filters"></div>
+            <div id="finding-list" class="scroll-list tall"></div>
+            <div id="finding-detail" class="card prose">Click a finding to read its evidence and what was done about it.</div>
+            <h3>Order of work for the owner</h3>
+            <div id="owner-steps" class="scroll-list xtall"></div>
+            <h3>Checks recorded in the premortem</h3>
+            <div id="recorded-list" class="scroll-list"></div>
+            <div id="left-open" class="card prose"></div>
+            <button class="reset" id="open-premortem">Read the premortem</button>
+            <p class="muted prose" id="data-note"></p>
+          </section>
+
+          <section id="print" hidden>
+            <h3>Print bed</h3>
+            <div class="filter-pills" id="printer-filter"></div>
+            <p class="muted prose" id="printer-note"></p>
+            <h3>Parts of this repository (<span id="own-count">0</span>)</h3>
+            <div id="solo-parts"></div>
+            <h3>Upstream printed parts (<span id="upstream-count">0</span>)</h3>
+            <p class="muted prose" id="upstream-note"></p>
+            <input type="search" id="upstream-filter" placeholder="Filter by file, group, material, purpose..." />
+            <div class="filter-pills" id="upstream-filters"></div>
+            <div id="upstream-list" class="scroll-list tall"></div>
+            <div id="upstream-detail" class="card prose">Click a part to see what it is for and how large it is on the bed.</div>
+            <div id="upstream-also"></div>
+            <button class="reset" id="back-3d-print">← Back to 3-D</button>
+          </section>
+        </div>
+      </aside>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

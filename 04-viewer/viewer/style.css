@@ -1,33 +1,42 @@
-:root {color-scheme:dark;--line:#303b4d;--accent:#fc755e;color:#edf2f8;background:#101620;font:14px/1.45 system-ui,sans-serif}
-* {box-sizing:border-box}
-body {margin:0}
-header,aside {background:#141b26}
-header {height:50px;display:flex;align-items:center;gap:24px;padding:0 18px;border-bottom:1px solid var(--line)}
-header b,small {letter-spacing:.1em}
-header i {display:inline-block;background:var(--accent);width:9px;height:9px;border-radius:2px}
-header span,footer,p {color:#afbbcb}
-header a {margin-left:auto}
-a {color:#ffac97;text-underline-offset:3px}
-main {height:calc(100dvh - 50px);display:grid;grid-template-columns:minmax(0,1fr) 300px}
-#stage {position:relative;background:radial-gradient(ellipse at center,#354455,#101722);overflow:hidden}
-#scene,canvas {width:100%;height:100%;display:block}
-.heading,footer {position:absolute;left:18px;pointer-events:none}
-.heading {top:16px}
-footer {bottom:12px;font-size:12px}
-h1,h2,p {margin:3px 0}
-h1 {font-size:21px;text-transform:capitalize}
-small {font-weight:700;color:var(--accent)}
-aside {padding:18px;overflow:auto;border-left:1px solid var(--line)}
-h2 {font-size:18px;margin-bottom:18px}
-aside>label:first-of-type,h3 {display:block;text-transform:uppercase;letter-spacing:.08em;color:#b7c4d6;font-size:11px;font-weight:700;margin:16px 0 6px}
-button,select {background:#202b3a;color:inherit;border:1px solid #455369;border-radius:5px;padding:7px;cursor:pointer}
-select {width:100%;text-transform:capitalize}
-#views {display:grid;grid-template-columns:1fr 1fr;gap:6px}
-button:hover,select:hover {border-color:var(--accent)}
-.check,#materials label {display:flex;align-items:center;gap:8px;padding:4px 0;cursor:pointer}
-.check {margin-top:10px}
-input {accent-color:var(--accent)}
-#materials {margin-bottom:20px}
-#materials i {width:12px;height:12px;border:1px solid #748195;border-radius:3px}
-aside>a {display:inline-block;margin:10px 10px 0 0}
-@media(max-width:720px){main{height:auto;grid-template-columns:1fr}#stage{height:60dvh}aside{border:0;border-top:1px solid var(--line)}header span{display:none}}
+/* Valkyrie-4 viewer: project-only rules. The shared look is kit/kit.css (Viewer Standard v1), loaded first. */
+#scene canvas { display: block; }
+
+/* Model tab: one row per assembly group (colour key and visibility) */
+#legend { display: flex; flex-direction: column; gap: 4px; }
+.legend-row { display: flex; align-items: center; gap: 8px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; font-size: 11.5px; cursor: pointer; }
+.legend-row:hover { border-color: var(--accent); }
+.legend-row i { width: 12px; height: 12px; border-radius: 3px; border: 1px solid rgba(255, 255, 255, 0.3); flex-shrink: 0; }
+.legend-row span:first-of-type { flex: 1; min-width: 0; }
+.legend-row.off { opacity: 0.45; cursor: not-allowed; }
+
+/* Rows that carry a sentence instead of a name; cards that carry running text */
+.row-text { min-width: 0; overflow-wrap: anywhere; }
+.row-text small { display: block; margin-top: 1px; }
+.row-pills { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex-shrink: 0; }
+.prose { overflow-wrap: anywhere; }
+.prose code, .row-text code { font: 11px ui-monospace, monospace; background: var(--panel-2); border: 1px solid var(--line); border-radius: 3px; padding: 0 3px; }
+.prose a { color: #74c0fc; }
+.prose h4 { margin: 8px 0 2px; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.prose .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.prose .card-head strong { font-size: 12.5px; color: #fff; }
+p.prose { margin: 0 0 8px; line-height: 1.5; }
+#left-open, #upstream-also { color: var(--muted); }
+#data-note { margin-top: 8px; }
+
+/* Document reader on the stage (build guide, premortem) */
+#doc { width: min(1000px, 100%); height: calc(100% - 88px); margin-top: 30px; overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 24px 22px; font-size: 13px; line-height: 1.6; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55); }
+#doc:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+#doc h1 { font-size: 19px; margin: 18px 0 8px; }
+#doc h2 { font-size: 15px; margin: 22px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+#doc h3, #doc h4 { font-size: 13px; margin: 18px 0 6px; color: var(--accent); }
+#doc p { margin: 8px 0; }
+#doc a { color: #74c0fc; }
+#doc code { font: 12px ui-monospace, monospace; background: var(--panel-2); border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; }
+#doc pre { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; overflow-x: auto; font: 12px/1.5 ui-monospace, monospace; }
+#doc table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 12px; line-height: 1.5; }
+#doc th, #doc td { border: 1px solid var(--line); padding: 5px 8px; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+#doc code, #doc a { overflow-wrap: anywhere; }
+#doc th { background: var(--panel-2); color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }
+#doc .doc-item { display: flex; gap: 8px; margin: 5px 0; }
+#doc .doc-item > span:first-child { flex: 0 0 22px; text-align: right; color: var(--accent); font-weight: 700; }
+#caption a { color: #74c0fc; }

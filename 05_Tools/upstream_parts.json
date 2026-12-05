@@ -1,0 +1,746 @@
+{
+ "comment": "Printed parts that come from the upstream projects, pinned to the commits that were audited on 2026-12-04. bbox_mm is the size as published (print orientation). 05_Tools/fetch_upstream.py downloads and verifies them.",
+ "repositories": {
+  "DraftShift/StealthChanger": {
+   "commit": "50e3c769297b273ac390fb33b455aa7f4dfe3099",
+   "license": "GPL-3.0"
+  },
+  "DraftShift/ModularDock": {
+   "commit": "597fad34f3a1233ed1c182ec221a8da9ba68ac33",
+   "license": "GPL-3.0"
+  },
+  "DraftShift/DoorBuffer": {
+   "commit": "d712885519d3a49be6f171dddfc8cb60879055d9",
+   "license": "GPL-3.0"
+  },
+  "DraftShift/CableManagement": {
+   "commit": "a106de08f081b4ee961e253d949d08b3425a4478",
+   "license": "GPL-3.0"
+  },
+  "PrintersForAnts/AntHead": {
+   "commit": "901ba392fc8c3ec9abc62f83fc40418dde083e99",
+   "license": "GPL-3.0"
+  },
+  "Annex-Engineering/Sherpa_Mini-Extruder": {
+   "commit": "e95e98dcb83f523c33f022acfd5be4893082ae3c",
+   "license": "ANNEX Engineering License Agreement (see LICENSE.md in the repository)"
+  },
+  "MotorDynamicsLab/LDOStealthChanger": {
+   "commit": "392e55d38ad536d33619b855e5d97604eb77ea49",
+   "license": "GPL-3.0"
+  },
+  "VoronDesign/Voron-2": {
+   "commit": "7b32e405f0719881cca782500c822e01e3b16bf2",
+   "license": "GPL-3.0"
+  }
+ },
+ "reference_only": {
+  "VoronDesign/Voron-2": "Base printer: print the Voron 2.4 R2 300 mm set from STLs/ as described in the Voron documentation, except Skirts/300/side_skirt_a/b (replaced by the Vorlong skirts above). 128 candidate STLs measured, largest 180 mm."
+ },
+ "parts": [
+  {
+   "group": "StealthChanger",
+   "repo": "DraftShift/StealthChanger",
+   "path": "STLs/Shuttle MGN12 (With belt grooves).stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Shuttle on the MGN12H X carriage",
+   "note": "The only part that needs supports (touching build plate).",
+   "bytes": 2105484,
+   "sha256": "bc1c4c47ee60b851c80ae89e474b7bce5532e0ca6757761bc5594c0d550e78f6",
+   "bbox_mm": [
+    45.9,
+    57.5,
+    21.7
+   ]
+  },
+  {
+   "group": "StealthChanger",
+   "repo": "DraftShift/StealthChanger",
+   "path": "STLs/Backplates/Anthead_SF.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Backplate of each tool (pins, magnet, OptoTap)",
+   "note": "",
+   "bytes": 343184,
+   "sha256": "911de6930e6e7f527ee3325a779a4441e4d9c01a514d95c2a04c8659b10be6b3",
+   "bbox_mm": [
+    55.0,
+    67.4,
+    28.7
+   ]
+  },
+  {
+   "group": "StealthChanger",
+   "repo": "DraftShift/StealthChanger",
+   "path": "STLs/Backplates/Anthead_Spacer.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Spacer between backplate and Anthead",
+   "note": "Anthead_Spacer_Full.stl is the alternative; see the Anthead build guide.",
+   "bytes": 71884,
+   "sha256": "2490beac79d048bf7472a4e4940c790ba5145eed0f547646d98639c522e8d8ba",
+   "bbox_mm": [
+    55.0,
+    16.6,
+    4.6
+   ]
+  },
+  {
+   "group": "StealthChanger",
+   "repo": "DraftShift/StealthChanger",
+   "path": "STLs/Endstops/Hall_Effect.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Trigger surface for the X end stop on the XY joint",
+   "note": "",
+   "bytes": 51784,
+   "sha256": "c5ba451fc04ec0df2e99ba9914e1738adebd88b21ccbb4a066cc17de0bc5f7ec",
+   "bbox_mm": [
+    26.2,
+    16.3,
+    31.2
+   ]
+  },
+  {
+   "group": "StealthChanger",
+   "repo": "DraftShift/StealthChanger",
+   "path": "STLs/Extras/BeltHelper/Left Block.stl",
+   "qty": 1,
+   "material": "any",
+   "purpose": "Belt helper (assembly aid for the shuttle)",
+   "note": "",
+   "bytes": 279384,
+   "sha256": "932abc0c42986d86054586dce13f575856b93bab7cbdcbc007d127ee4741893d",
+   "bbox_mm": [
+    42.4,
+    81.0,
+    11.0
+   ]
+  },
+  {
+   "group": "StealthChanger",
+   "repo": "DraftShift/StealthChanger",
+   "path": "STLs/Extras/BeltHelper/Left Clip.stl",
+   "qty": 1,
+   "material": "any",
+   "purpose": "Belt helper (assembly aid for the shuttle)",
+   "note": "",
+   "bytes": 66884,
+   "sha256": "7bc74a429e1915b40b85ad02f64eb0854c3d640b8ff677f683974868e2da47ad",
+   "bbox_mm": [
+    9.5,
+    37.0,
+    5.0
+   ]
+  },
+  {
+   "group": "StealthChanger",
+   "repo": "DraftShift/StealthChanger",
+   "path": "STLs/Extras/BeltHelper/Right Block.stl",
+   "qty": 1,
+   "material": "any",
+   "purpose": "Belt helper (assembly aid for the shuttle)",
+   "note": "",
+   "bytes": 307784,
+   "sha256": "48b87bfc1bc4e3dd61b864923d38eb2068aaa539051ee313ebde03c1ce0c103a",
+   "bbox_mm": [
+    42.4,
+    81.0,
+    11.0
+   ]
+  },
+  {
+   "group": "StealthChanger",
+   "repo": "DraftShift/StealthChanger",
+   "path": "STLs/Extras/BeltHelper/Right Clip.stl",
+   "qty": 1,
+   "material": "any",
+   "purpose": "Belt helper (assembly aid for the shuttle)",
+   "note": "",
+   "bytes": 66884,
+   "sha256": "596ef8632154ea9a14bb1ed02c53f0373430b9bea085ee8497d209c380f73b60",
+   "bbox_mm": [
+    9.5,
+    37.0,
+    5.0
+   ]
+  },
+  {
+   "group": "Modular Dock",
+   "repo": "DraftShift/ModularDock",
+   "path": "STLs/Anthead/Base.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Dock base the tool rests on (60 mm wide)",
+   "note": "",
+   "bytes": 222584,
+   "sha256": "6c097fb14f90d732f426e06f83a2b045f40b647a9d7b0311cba9e8a032523ad2",
+   "bbox_mm": [
+    59.7,
+    33.8,
+    55.1
+   ]
+  },
+  {
+   "group": "Modular Dock",
+   "repo": "DraftShift/ModularDock",
+   "path": "STLs/Anthead/Back.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Adjustable back of the dock base",
+   "note": "",
+   "bytes": 130284,
+   "sha256": "f706518c0e69d6f7441f0627f6a2374d256a2660a0a72014de5cdffa47cfdd35",
+   "bbox_mm": [
+    60.0,
+    28.6,
+    10.2
+   ]
+  },
+  {
+   "group": "Modular Dock",
+   "repo": "DraftShift/ModularDock",
+   "path": "STLs/Blockers/Cup_Body.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Nozzle blocker body (cup version)",
+   "note": "",
+   "bytes": 85784,
+   "sha256": "1986d7d3c0d1c217b7cf8d565602b1cc180d18ae580cb2706f2507a9cb5fce5c",
+   "bbox_mm": [
+    15.6,
+    46.8,
+    22.1
+   ]
+  },
+  {
+   "group": "Modular Dock",
+   "repo": "DraftShift/ModularDock",
+   "path": "STLs/Blockers/Cup.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Nozzle blocker cup (filled with RTV silicone)",
+   "note": "",
+   "bytes": 150884,
+   "sha256": "b15bd3f7b5a7d9fd8aafabb9782a5e92450fa268546af2aaf41b0e091ac0a6b2",
+   "bbox_mm": [
+    14.2,
+    15.4,
+    7.0
+   ]
+  },
+  {
+   "group": "Modular Dock",
+   "repo": "DraftShift/ModularDock",
+   "path": "STLs/Frame/Left.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Dock frame upright, left (standard height)",
+   "note": "",
+   "bytes": 112184,
+   "sha256": "6c34dc73141df9284e28960ffd6b11395c455ca1bffdf3a6b2fef15115fd386f",
+   "bbox_mm": [
+    27.6,
+    143.8,
+    14.8
+   ]
+  },
+  {
+   "group": "Modular Dock",
+   "repo": "DraftShift/ModularDock",
+   "path": "STLs/Frame/Right.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Dock frame upright, right (standard height)",
+   "note": "",
+   "bytes": 112184,
+   "sha256": "43bfcf2b816622e670acdae7550ef838bdb06a500c7a02d75d5bf53501d4b37b",
+   "bbox_mm": [
+    27.6,
+    143.8,
+    14.8
+   ]
+  },
+  {
+   "group": "Modular Dock",
+   "repo": "DraftShift/ModularDock",
+   "path": "STLs/Frame/2020/Top_Crossbar.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Dock frame top, on the top front extrusion",
+   "note": "",
+   "bytes": 124484,
+   "sha256": "106863852b1504ab3e0c50de7a7457bf47c1c3141a6470f0dcfc2fe4d4db93d9",
+   "bbox_mm": [
+    60.0,
+    23.3,
+    40.0
+   ]
+  },
+  {
+   "group": "Modular Dock",
+   "repo": "DraftShift/ModularDock",
+   "path": "STLs/Frame/2020/Bottom_Crossbar.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Dock frame bottom, on the crossbar",
+   "note": "",
+   "bytes": 158484,
+   "sha256": "1e1f5dec13e869cdc59f3c7b12ded0f9b391938e9d19ddd3b2da69817fec6953",
+   "bbox_mm": [
+    23.1,
+    27.9,
+    60.0
+   ]
+  },
+  {
+   "group": "Door Buffer",
+   "repo": "DraftShift/DoorBuffer",
+   "path": "STL/Stock Voron/Standard docks/300/Top left corner.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Door buffer frame; Left/Right carry the 450 mm crossbar at Z 270-290",
+   "note": "",
+   "bytes": 1910841,
+   "sha256": "0784739e07839e0d276df9306112453841359375366e76816cd59dcc4f207bb7",
+   "bbox_mm": [
+    160.0,
+    170.0,
+    20.0
+   ]
+  },
+  {
+   "group": "Door Buffer",
+   "repo": "DraftShift/DoorBuffer",
+   "path": "STL/Stock Voron/Standard docks/300/Top.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Door buffer frame; Left/Right carry the 450 mm crossbar at Z 270-290",
+   "note": "",
+   "bytes": 539990,
+   "sha256": "9bbde41c7e91fdaecadad1518fb199dbebbcedbbe6521e927fb228afae9d5021",
+   "bbox_mm": [
+    146.0,
+    20.0,
+    20.0
+   ]
+  },
+  {
+   "group": "Door Buffer",
+   "repo": "DraftShift/DoorBuffer",
+   "path": "STL/Stock Voron/Standard docks/300/Top right corner.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Door buffer frame; Left/Right carry the 450 mm crossbar at Z 270-290",
+   "note": "",
+   "bytes": 1957067,
+   "sha256": "3a053c68ed7393bc5a9e957c4873f7ae81edd9dc166a30b7f0a8ce3230c4b5a1",
+   "bbox_mm": [
+    160.0,
+    170.0,
+    20.0
+   ]
+  },
+  {
+   "group": "Door Buffer",
+   "repo": "DraftShift/DoorBuffer",
+   "path": "STL/Stock Voron/Standard docks/300/Left.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Door buffer frame; Left/Right carry the 450 mm crossbar at Z 270-290",
+   "note": "",
+   "bytes": 1078152,
+   "sha256": "0fc0968286625049792aca789f07949c3ccad5977da52f869679edeae50aa9b4",
+   "bbox_mm": [
+    20.0,
+    146.0,
+    20.0
+   ]
+  },
+  {
+   "group": "Door Buffer",
+   "repo": "DraftShift/DoorBuffer",
+   "path": "STL/Stock Voron/Standard docks/300/Right.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Door buffer frame; Left/Right carry the 450 mm crossbar at Z 270-290",
+   "note": "",
+   "bytes": 1080186,
+   "sha256": "7b76a3d433c0e660c19944284f339fe0d8f9d16279e9b3b4e4096afa7c4d56c6",
+   "bbox_mm": [
+    20.0,
+    146.0,
+    20.0
+   ]
+  },
+  {
+   "group": "Door Buffer",
+   "repo": "DraftShift/DoorBuffer",
+   "path": "STL/Stock Voron/Standard docks/300/Bottom left corner.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Door buffer frame; Left/Right carry the 450 mm crossbar at Z 270-290",
+   "note": "",
+   "bytes": 383984,
+   "sha256": "8802a1a51db26137afa2dc9da9aae49479a4ed694b274fdb57fd9ae351ccc710",
+   "bbox_mm": [
+    160.0,
+    170.0,
+    20.0
+   ]
+  },
+  {
+   "group": "Door Buffer",
+   "repo": "DraftShift/DoorBuffer",
+   "path": "STL/Stock Voron/Standard docks/300/Bottom.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Door buffer frame; Left/Right carry the 450 mm crossbar at Z 270-290",
+   "note": "",
+   "bytes": 541027,
+   "sha256": "ee15a63a6446df4032021f0939991ead30784d7d0964e034043caa078df6e62d",
+   "bbox_mm": [
+    146.0,
+    20.0,
+    20.0
+   ]
+  },
+  {
+   "group": "Door Buffer",
+   "repo": "DraftShift/DoorBuffer",
+   "path": "STL/Stock Voron/Standard docks/300/Bottom right corner.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Door buffer frame; Left/Right carry the 450 mm crossbar at Z 270-290",
+   "note": "",
+   "bytes": 1910500,
+   "sha256": "becd7267040de843d262c1233d559441203eb82d84301e9ff24a69c84812e76a",
+   "bbox_mm": [
+    160.0,
+    170.0,
+    20.0
+   ]
+  },
+  {
+   "group": "Umbilicals",
+   "repo": "DraftShift/CableManagement",
+   "path": "STLs/Umbilical/Voron/TPU_Version/300/Voron300_Plate_4_Tools_TPU_Version.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Umbilical plate for 4 tools on the rear top extrusion",
+   "note": "",
+   "bytes": 668584,
+   "sha256": "59720f8d1434dd491ce972df95a31080f50f342162a1082fc10d33822219fa13",
+   "bbox_mm": [
+    165.0,
+    109.2,
+    29.9
+   ]
+  },
+  {
+   "group": "Umbilicals",
+   "repo": "DraftShift/CableManagement",
+   "path": "STLs/Umbilical/Voron/TPU_Version/[tpu]_Clip_Voron_x5xN.stl",
+   "qty": 20,
+   "material": "TPU",
+   "purpose": "Clips that tie cable, PTFE tube and spring steel (5 per umbilical)",
+   "note": "",
+   "bytes": 67884,
+   "sha256": "e960e16c0bd2a4ae1738ed065e89fa873a0e9577c92ffff9bc13ee6406a1bbbc",
+   "bbox_mm": [
+    13.5,
+    9.6,
+    8.0
+   ]
+  },
+  {
+   "group": "Umbilicals",
+   "repo": "DraftShift/CableManagement",
+   "path": "STLs/Umbilical/Voron/TPU_Version/[tpu]_Relief_Voron_xN.stl",
+   "qty": 4,
+   "material": "TPU",
+   "purpose": "Strain relief at the umbilical plate",
+   "note": "",
+   "bytes": 201784,
+   "sha256": "6cbfc8ad229fcf2dcb423f5bbb5ca39cdca71ec824e3350d14d4e05387d46cb8",
+   "bbox_mm": [
+    18.0,
+    15.1,
+    39.5
+   ]
+  },
+  {
+   "group": "Umbilicals",
+   "repo": "DraftShift/CableManagement",
+   "path": "STLs/Umbilical/Voron/TPU_Version/[tpu]_Terminator_Voron_xN.stl",
+   "qty": 4,
+   "material": "TPU",
+   "purpose": "End piece of the spring steel at the tool",
+   "note": "",
+   "bytes": 66584,
+   "sha256": "4d3db41e8e2e0b49d057fca514e3f353a6afb87efbe2add651e15367cd85ba83",
+   "bbox_mm": [
+    13.5,
+    9.6,
+    26.0
+   ]
+  },
+  {
+   "group": "Umbilicals",
+   "repo": "DraftShift/CableManagement",
+   "path": "STLs/FannyPack/STLs/base.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Fanny Pack: housing of the CAN distribution board on the rear",
+   "note": "",
+   "bytes": 586384,
+   "sha256": "ad0ab60874e7cf74534d25b7aa1e323b6732459edf6c614e81485f8137f98b16",
+   "bbox_mm": [
+    158.6,
+    120.0,
+    33.6
+   ]
+  },
+  {
+   "group": "Umbilicals",
+   "repo": "DraftShift/CableManagement",
+   "path": "STLs/FannyPack/STLs/[a]_sc_voron_cover.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Fanny Pack cover",
+   "note": "",
+   "bytes": 169484,
+   "sha256": "7fce53d73ddb62bbcdca597fa6a050400e07738bab25bcd8bd5eb35ef3549d1a",
+   "bbox_mm": [
+    158.6,
+    120.0,
+    36.6
+   ]
+  },
+  {
+   "group": "Umbilicals",
+   "repo": "DraftShift/CableManagement",
+   "path": "STLs/FannyPack/STLs/brackets/main/[a]_ceb_bracket_v1.0.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Fanny Pack bracket for the BTT CEB distribution board",
+   "note": "Pick the bracket that matches the distribution board you buy.",
+   "bytes": 225684,
+   "sha256": "76148a7cf36ba73e928205628c471b12d0b3d40548236b693488a1daa2aea005",
+   "bbox_mm": [
+    137.5,
+    20.0,
+    5.2
+   ]
+  },
+  {
+   "group": "Anthead toolhead",
+   "repo": "PrintersForAnts/AntHead",
+   "path": "STLs/Main_Bodies/Sherpa/Voron/ant_head_main_body_voron_sherpa_sf_x1.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Main body, Sherpa bolt pattern, standard flow",
+   "note": "",
+   "bytes": 1336884,
+   "sha256": "dfa3333b566aca4ca57ada90526fedb761865d4180aa1101d9bf2d8ccca9866e",
+   "bbox_mm": [
+    50.8,
+    63.8,
+    38.6
+   ]
+  },
+  {
+   "group": "Anthead toolhead",
+   "repo": "PrintersForAnts/AntHead",
+   "path": "STLs/Ducts/SF/[a]_left_duct_x1.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Left part-cooling duct (4010 blower)",
+   "note": "",
+   "bytes": 347084,
+   "sha256": "55494ba206c21bcc6e6cc8d7b0b968c2c1537de97c1d63140638d4c464437b7b",
+   "bbox_mm": [
+    13.8,
+    72.3,
+    42.0
+   ]
+  },
+  {
+   "group": "Anthead toolhead",
+   "repo": "PrintersForAnts/AntHead",
+   "path": "STLs/Ducts/SF/[a]_right_duct_x1.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Right part-cooling duct (4010 blower)",
+   "note": "",
+   "bytes": 340284,
+   "sha256": "825c43bdc5dddedf703af3764655b34afdf5654e2c8be47b7f499cc052cbbdfc",
+   "bbox_mm": [
+    13.8,
+    72.3,
+    42.0
+   ]
+  },
+  {
+   "group": "Anthead toolhead",
+   "repo": "PrintersForAnts/AntHead",
+   "path": "STLs/Hotends/[a]_dragon_m2.5_x1.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Hot-end mount for a TZ-V6 with its stock nozzle (Dragon pattern, M2.5 screws)",
+   "note": "UNVERIFIED screw size of the hot end: [a]_dragon_x1.stl is the other published version; [a]_tzv6_v6nozzle_x1.stl is for a TZ-V6 with a V6 nozzle.",
+   "bytes": 1109584,
+   "sha256": "b164421b0e9aca4d7b50dadd06083ed126ccd5e4278146804cd2aabe6d2c6da0",
+   "bbox_mm": [
+    43.1,
+    37.0,
+    24.4
+   ]
+  },
+  {
+   "group": "Anthead toolhead",
+   "repo": "PrintersForAnts/AntHead",
+   "path": "STLs/Grills/[a]_hex_grill_x1.stl",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Front grill",
+   "note": "",
+   "bytes": 458984,
+   "sha256": "fb34411a06e35efee4a74b8745cd8870cd8b620c537ee8e7b7735b16f48726a8",
+   "bbox_mm": [
+    30.6,
+    41.4,
+    2.8
+   ]
+  },
+  {
+   "group": "Sherpa Mini extruder",
+   "repo": "Annex-Engineering/Sherpa_Mini-Extruder",
+   "path": "STLs/housing_core_x1_rev16.STL",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Extruder housing core",
+   "note": "",
+   "bytes": 4644984,
+   "sha256": "1e2ac2293de4ddd2f6123d1c75df82ec0b29d7a53ccfd7cadb37af6fdd3b88da",
+   "bbox_mm": [
+    51.2,
+    32.5,
+    17.5
+   ]
+  },
+  {
+   "group": "Sherpa Mini extruder",
+   "repo": "Annex-Engineering/Sherpa_Mini-Extruder",
+   "path": "STLs/housing_rear_x1_rev17.STL",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Extruder housing rear",
+   "note": "",
+   "bytes": 1432284,
+   "sha256": "7131f238ebe49b0707dfc11ad9f1f62ddb07399eb4cdbc1167367468f3a068af",
+   "bbox_mm": [
+    51.2,
+    38.3,
+    7.0
+   ]
+  },
+  {
+   "group": "Sherpa Mini extruder",
+   "repo": "Annex-Engineering/Sherpa_Mini-Extruder",
+   "path": "STLs/[a]_housing_front_x1_rev15.STL",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Extruder housing front",
+   "note": "",
+   "bytes": 285384,
+   "sha256": "cd0828807c5fcafb790265fb475d0b8f5cbd9e08bae23723b4cd4525b35f7d99",
+   "bbox_mm": [
+    24.8,
+    26.5,
+    3.9
+   ]
+  },
+  {
+   "group": "Sherpa Mini extruder",
+   "repo": "Annex-Engineering/Sherpa_Mini-Extruder",
+   "path": "STLs/[a]_idler_arm_long_x1_rev16a.STL",
+   "qty": 4,
+   "material": "ASA / ABS",
+   "purpose": "Idler arm",
+   "note": "",
+   "bytes": 1125984,
+   "sha256": "d32b7a35e5dc1e1dab4ee8889b1a62012080d74ececd1963d17bcc62b7cbf46b",
+   "bbox_mm": [
+    21.6,
+    38.8,
+    9.8
+   ]
+  },
+  {
+   "group": "Calibration probe",
+   "repo": "MotorDynamicsLab/LDOStealthChanger",
+   "path": "STLs/LDO SexBall Probe Block.stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Block of the SexBall nozzle probe on the bed extrusion",
+   "note": "",
+   "bytes": 375184,
+   "sha256": "7355af95cc8d06cad7ba04ab3e5cc9d874be5a78935c905b78e3d52b4a5fdb9d",
+   "bbox_mm": [
+    35.0,
+    20.8,
+    24.5
+   ]
+  },
+  {
+   "group": "Tophat",
+   "repo": "MotorDynamicsLab/LDOStealthChanger",
+   "path": "STLs/LDO Tophat Hinge (1mm foam).stl",
+   "qty": 1,
+   "material": "ASA / ABS",
+   "purpose": "Hinges of the extrusion tophat",
+   "note": "",
+   "bytes": 1422284,
+   "sha256": "bd85da65ef9acb741a87814e8ed587e03971001f5aea719e7b45431e328c5283",
+   "bbox_mm": [
+    90.0,
+    211.1,
+    42.0
+   ]
+  },
+  {
+   "group": "Tophat",
+   "repo": "VoronDesign/Voron-2",
+   "path": "STLs/Panel_Mounting/corner_panel_clip_4mm_x8.stl",
+   "qty": 18,
+   "material": "ASA / ABS",
+   "purpose": "Tophat panel clips, corners",
+   "note": "",
+   "bytes": 349784,
+   "sha256": "bee8029494b226d4efdce707597e88dd7b0cc3efc1b8b07d9d956f87f2f8bb5b",
+   "bbox_mm": [
+    35.0,
+    35.0,
+    7.0
+   ]
+  },
+  {
+   "group": "Tophat",
+   "repo": "VoronDesign/Voron-2",
+   "path": "STLs/Panel_Mounting/midspan_panel_clip_4mm_x7.stl",
+   "qty": 18,
+   "material": "ASA / ABS",
+   "purpose": "Tophat panel clips, mid span",
+   "note": "",
+   "bytes": 298984,
+   "sha256": "e48b6e0a315456c00928fba39f98cd79878c3aa1e928e5881ed23d8e5906f47f",
+   "bbox_mm": [
+    35.0,
+    20.0,
+    7.0
+   ]
+  }
+ ]
+}

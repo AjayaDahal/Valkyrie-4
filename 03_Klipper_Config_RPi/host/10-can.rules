@@ -1,0 +1,4 @@
+# Valkyrie-4 CAN bus.  Install as /etc/udev/rules.d/10-can.rules on the Raspberry Pi.
+# Transmit queue of 128 packets, as recommended by Klipper:
+# https://www.klipper3d.org/CANBUS_Troubleshooting.html#use-an-appropriate-txqueuelen-setting
+SUBSYSTEM=="net", ACTION=="change|add", KERNEL=="can*"  ATTR{tx_queue_len}="128"

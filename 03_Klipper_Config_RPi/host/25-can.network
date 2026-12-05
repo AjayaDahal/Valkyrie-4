@@ -1,0 +1,15 @@
+# Valkyrie-4 CAN bus.  Install as /etc/systemd/network/25-can.network on the Raspberry Pi
+# (current MainsailOS / Raspberry Pi OS use systemd-networkd, not ifupdown):
+#   sudo systemctl enable --now systemd-networkd
+#   sudo systemctl disable systemd-networkd-wait-online.service
+# Source: https://canbus.esoterical.online/Getting_Started.html
+# The bit rate must equal the "CAN bus speed" compiled into the Klipper / Katapult firmware of
+# all four EBB36 boards (1000000).
+[Match]
+Name=can*
+
+[CAN]
+BitRate=1M
+
+[Link]
+RequiredForOnline=no

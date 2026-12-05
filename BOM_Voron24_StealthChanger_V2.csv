@@ -1,22 +1,54 @@
 Category,Component,Specification / V2 Premortem Notes,Qty,Unit Cost (USD),Total (USD),Suggested Source
-Frame & Motion,2020 Extrusion Frame Kit (Extended Y),460(X) x 520(Y) x 480(Z) mm (+60 mm Y recovers full 300 mm bed),1,95.00,95.00,Misumi / LDO / Formbot
-Frame & Motion,2020 Tophat Extrusion Kit,140 mm tall tophat (total Z=620 mm) for kink-free CAN umbilicals,1,35.00,35.00,Misumi / AliExpress
-Frame & Motion,MGN12H Linear Rails (X/Y),"1x 350 mm (X), 2x 400 mm (Y) stainless w/ preload",3,22.00,66.00,AliExpress / Fabreeko
-Frame & Motion,MGN9H Linear Rails (4x Z),4x 400 mm vertical Z rails,4,16.00,64.00,AliExpress / Fabreeko
-Frame & Motion,"GT2 Belts, Pulleys & Idlers Kit",Gates 2GT 6 mm (X/Y) & 9 mm (Z) + 20T pulleys + F695 bearings,1,65.00,65.00,Formbot / West3D
-Frame & Motion,Nema 17 Stepper Motors,6x 1.8 deg 48 mm steppers (2x A/B CoreXY + 4x Z-drives),6,14.00,84.00,StepperOnline / LDO
-Bed & Heating,300x300 mm Cast Aluminum Bed + PEI,MIC-6 8 mm plate + magnetic textured PEI + 600W AC silicone heater + SSR,1,135.00,135.00,Formbot / Keenovo
-Power & Mainboard,350W 24V Power Supply (V2 Upgrade),MeanWell LRS-350-24 (required for 4x ceramic hotends peak load),1,36.00,36.00,DigiKey / Amazon
-Power & Mainboard,Printer Mainboard (8-Driver),BTT Octopus V1.1 / Pro + 6x TMC2209 drivers,1,72.00,72.00,BigTreeTech / Amazon
-Power & Mainboard,Raspberry Pi + Display (Owned),User-supplied Raspberry Pi + Display (MainsailOS + KlipperScreen),1,0.00,0.00,Already Owned
-CAN & Toolchanger,USB-to-CAN Adapter + CAN Hub,BTT U2C v2.1 + 4-port 24V/CAN distribution board (120 Ohm end term),1,38.00,38.00,BigTreeTech / AliExpress
-CAN & Toolchanger,Nudge / Sexball Calibration Probe Kit,Microswitch + steel balls + pins for automatic X/Y/Z nozzle offsets,1,20.00,20.00,West3D / AliExpress
-CAN & Toolchanger,Shuttle & Dock Hardware Pack,"12x M3 FHCS cones, M3x16 steel pins, 4x silicone nozzle-blocker pads",1,18.00,18.00,McMaster / AliExpress
-4x Toolheads,TZ-V6 2.0 Ceramic Hotend,"Bambu-style 14 mm M3 flange, ceramic heater, thermistor, brass nozzle",4,18.00,72.00,Trianglelab / AliExpress
-4x Toolheads,Sherpa Mini Extruder Hardware Kit,BMG dual-gear kit + Nema 14 36 mm pancake stepper (10T pinion),4,24.00,96.00,AliExpress / Fysetc
-4x Toolheads,BTT EBB36 v1.2 CAN Toolhead PCB,1 per head (remove 120 Ohm jumper on T0-T2; keep ON on T3),4,19.00,76.00,BigTreeTech / Amazon
-4x Toolheads,Cooling Fans (3010 + 5015),4x 3010 24V axial heatsink fans + 4x 5015 24V radial blowers,4,10.00,40.00,GDSTime / AliExpress
-4x Toolheads,Opto-Tap Tool Presence Sensors,Optical endstop boards for V2 backplate crash detection,4,5.00,20.00,AliExpress / West3D
-4x Toolheads,PTFE/Silicone CAN Umbilicals + Wire,4x 1.5 m PTFE-jacketed 4-wire CAN cables + 1.5 mm spring-steel spine,4,12.00,48.00,Igus / AliExpress
-Fasteners & Print,M3/M5 Hardware & Heat-Set Inserts,"M3x5x4 brass inserts (150x), M3/M5 SHCS assortment, M5 T-nuts",1,45.00,45.00,Amazon / AliExpress
-Fasteners & Print,ABS / ASA Structural Filament,"2 kg Voron Red + Matte Black ASA or ABS-GF (0.2 mm, 4 walls, 40%)",2,22.00,44.00,Polymaker / eSUN
+Frame & Motion,"2020 extrusion, frame verticals","4 x 480 mm (Voron 2.4 R2 300 mm, unchanged)",4,6.00,24.00,Misumi HFSB5-2020 / LDO / Formbot
+Frame & Motion,"2020 extrusion, frame X horizontals","4 x 420 mm, front and rear, top and bottom (unchanged)",4,5.50,22.00,Misumi HFSB5-2020 / LDO / Formbot
+Frame & Motion,"2020 extrusion, frame Y horizontals + bed rails",6 x 520 mm instead of 420 mm: Vorlong +100y (DraftShift/StealthChanger UserMods/TheSin-). Outside size 460 x 560 x 480 mm,6,6.50,39.00,Misumi HFSB5-2020-520-TPW
+Frame & Motion,"2020 extrusion, gantry Y",2 x 500 mm instead of 400 mm (Vorlong +100y),2,6.50,13.00,Misumi HFSB5-2020-500
+Frame & Motion,"2020 extrusion, gantry X","1 x, length per the official Voron 2.4 R2 300 mm BOM (unchanged)",1,5.50,5.50,Misumi / LDO / Formbot
+Frame & Motion,"MGN12H linear rail, X","1 x 350 mm (300 mm spec per the official Voron BOM, unchanged)",1,22.00,22.00,AliExpress / Fabreeko
+Frame & Motion,"MGN9H linear rail, Y",2 x 450 mm instead of 350 mm (Vorlong +100y),2,18.00,36.00,AliExpress / Fabreeko
+Frame & Motion,"MGN9H linear rail, Z","4 x 350 mm (300 mm spec per the official Voron BOM, unchanged: the Z drive and idler parts are designed for it)",4,16.00,64.00,AliExpress / Fabreeko
+Frame & Motion,"GT2 6 mm open belt, A/B",2 x 2000 mm Gates LL-2GT-6 instead of 1800 mm (Vorlong +100y),2,9.00,18.00,Formbot / West3D
+Frame & Motion,Voron 2.4 R2 motion hardware,"9 mm Z belts, pulleys, idler bearings, Z-drive gear sets per the official Voron BOM",1,65.00,65.00,Formbot / West3D
+Frame & Motion,NEMA17 stepper motors,"6 x 1.8 deg 48 mm (2 x A/B + 4 x Z), e.g. LDO-42STH48-2004AC",6,14.00,84.00,StepperOnline / LDO
+Frame & Motion,"Panels, 3 mm","Vorlong +100y: 2 side 533x453, top 533x433, deck + bottom 519x419 (DXF in the usermod); stock back 433x453 and 2 doors 216.5x453",1,90.00,90.00,Local plastics supplier
+Frame & Motion,Rest of the Voron 2.4 R2 300 mm BOM,"Everything not listed here (feet, Z drives, DIN rails, fused mains inlet, wiring, bay fans, panel hardware): official BOM at vorondesign.com/voron2.4. Not needed: X cable chain, Stealthburner, Tap rail",1,180.00,180.00,Voron kit vendor / self-sourced
+Bed & Heating,300 x 300 mm cast aluminium bed + PEI,8 mm MIC-6 plate + magnet + textured PEI sheet,1,85.00,85.00,Formbot / LDO
+Bed & Heating,Mains silicone bed heater + SSR,600 W heater with 100K 3950 thermistor (Keenovo); SSR switched by Octopus HE1 (PA3). Bond the bed plate to protective earth,1,50.00,50.00,Keenovo / Omron
+Bed & Heating,Bed thermal fuse 115-125 C,"In series with the mains heater, fixed to the plate (Voron electrical guide)",1,3.00,3.00,DigiKey / AliExpress
+Power & Mainboard,24 V power supply,"Mean Well LRS-350-24 (350 W, 14.6 A, 215x115x30 mm). Set the 115/230 V switch before first power-up. Heat the tools one after the other (PREHEAT_TOOLS)",1,36.00,36.00,DigiKey / Mouser
+Power & Mainboard,5 V power supply for the Raspberry Pi,"Mean Well RS-25-5 (5 A), Voron spec, bracket rs25_psu_bracket.stl. Join 0 V of both supplies",1,12.00,12.00,DigiKey / Mouser
+Power & Mainboard,Printer mainboard,"BigTreeTech Octopus V1.1 (STM32F446, NOT the Pro: printer.cfg uses its pin map) + 6 x TMC2209",1,72.00,72.00,BigTreeTech / Amazon
+Power & Mainboard,Raspberry Pi + display (owned),Pi 3B+/4B/5 on 08_raspberry_pi_2020_tray.stl with 4 x M2.5x8 screws. Display model unknown: choose its mount when the display is identified,1,0.00,0.00,Already owned
+CAN & Wiring,USB-to-CAN adapter,BigTreeTech U2C V2.1 (candleLight firmware); 120 ohm jumper fitted,1,15.00,15.00,BigTreeTech / AliExpress
+CAN & Wiring,24 V + CAN distribution board,"Passive board with at least 4 outputs for the Fanny Pack, e.g. BTT CEB. It must not add a third 120 ohm terminator",1,15.00,15.00,BigTreeTech / AliExpress
+CAN & Wiring,"24 V trunk wire, PSU to distribution board","2 m of 14 AWG (2.1 mm2) red/black pair, fused 15 A at the supply",1,5.00,5.00,Amazon / AliExpress
+CAN & Wiring,Fuses,"1 x 15 A for the 24 V trunk + 4 x 5 A in-line, one per umbilical (EBB36 input is rated 6 A)",1,6.00,6.00,DigiKey / Amazon
+CAN & Wiring,Umbilical cable,4 x 1.5 m high-flex: 2 x 20 AWG (0.5 mm2) power + 1 twisted pair 24 AWG for CAN H/L,4,10.00,40.00,Igus / AliExpress
+CAN & Wiring,Umbilical PTFE tube 4 mm OD,"4 x 1.5 m filament path, clipped to the cable",4,3.00,12.00,Capricorn / AliExpress
+CAN & Wiring,Flat spring steel 3 x 0.3 mm,"4 x about 1 m, spine of each umbilical (DraftShift umbilical guide)",4,3.00,12.00,AliExpress / LDO
+CAN & Wiring,Molex Micro-Fit 3.0 2x2 plug + crimps,Power/CAN plug of each EBB36 V1.2,4,2.00,8.00,DigiKey / AliExpress
+StealthChanger,Brass bushing 4 x 6 x 6 mm,3 in the shuttle. Buy spares: the fit of pin and bushing decides the repeatability,3,1.50,4.50,AliExpress / Amazon
+StealthChanger,"Dowel pin 4 x 12 mm, rounded end, M3 internal thread",3 per backplate,12,0.80,9.60,AliExpress / Amazon
+StealthChanger,Magnet 6 x 3 mm N52,3 shuttle + 4 backplates + 8 dock bases + 8 Anthead ducts + 8 Fanny Pack,31,0.40,12.40,KB-3D / AliExpress
+StealthChanger,OptoTap PCB,"1 per tool: Z probe and tool detection, on the EBB36 end-stop port (5 V)",4,5.00,20.00,AliExpress / West3D
+StealthChanger,"M3 x 6 FHCS, magnetic steel",2 per backplate (preload screws; stainless does not work),8,0.20,1.60,McMaster / AliExpress
+StealthChanger,"M3 x 40 SHCS, fully threaded","2, stiffen the printed shuttle",2,0.30,0.60,McMaster / AliExpress
+StealthChanger,SexBall nozzle probe kit,"Hartk-style Z end-stop body with sleeve + M5x30 shaft + 12 mm ball with M5 thread + 8x10x5 bushing, on Octopus DIAG_2 (PG10)",1,20.00,20.00,West3D / AliExpress
+Docks & Tophat,"2020 extrusion, dock crossbar","1 x 450 mm, held by the Door Buffer in FRONT of the frame at Z 270-290 mm (DraftShift Door Buffer, Voron 300)",1,5.50,5.50,Misumi / AliExpress
+Docks & Tophat,Nozzle blocker hardware,Per dock: 1 pen spring + 1 M3x16 SHCS; high-temperature RTV silicone for the 4 cups,4,2.00,8.00,Hardware store / AliExpress
+Docks & Tophat,M5 x 10 BHCS + M5 T-nut,4 per dock (Modular Dock on the top extrusion and on the crossbar),16,0.25,4.00,McMaster / AliExpress
+Docks & Tophat,"2020 extrusion, tophat verticals","4 x 200 mm (DraftShift extrusion tophat for a Voron 300; adds 200 mm, total height 680 mm)",4,3.50,14.00,Misumi / AliExpress
+Docks & Tophat,"2020 extrusion, tophat horizontals","4 x 420 mm (X) + 4 x 520 mm (Y, because of the Vorlong frame)",8,6.00,48.00,Misumi / AliExpress
+Docks & Tophat,"Tophat panels, 3 mm",2 x 433x173 mm front/back (DraftShift table) + 2 x 533x173 mm sides (100 mm longer for the Vorlong: check against the built frame),1,40.00,40.00,Local plastics supplier
+Docks & Tophat,Tophat hardware,"2 x 625-2RS bearing, 18 x M5x16 BHCS, 2 x M5 shim, 59 x M3x8 + 12 x M3x12 SHCS, 82 x M3 T-nut, 15 m of 5x1 mm foam tape",1,25.00,25.00,LDO Tophat and Door Buffer kit / AliExpress
+Docks & Tophat,Door buffer hardware,"22 x M3 T-nut, 20 x M3x8 + 2 x M3x20 SHCS",1,6.00,6.00,LDO Tophat and Door Buffer kit / AliExpress
+4x Toolheads,TZ-V6 2.0 hot end,"24 V ceramic heater. CHECK ON THE LISTING before wiring: heater watts, thermistor type (sensor_type), top thread M2.5 or M3 (Anthead mount)",4,18.00,72.00,Trianglelab / AliExpress
+4x Toolheads,Sherpa Mini hardware kit + NEMA14 motor,"BMG gear set, bearings, 36 mm round pancake with pinion, e.g. LDO-36STH20-1004AHG. Count the pinion teeth: 10 -> gear_ratio 50:10, 8 -> 50:8",4,24.00,96.00,AliExpress / Fysetc
+4x Toolheads,BigTreeTech EBB36 CAN V1.2,"1 per tool (51.5 x 37 mm, 2 x M3 on 43.85 mm); 120 ohm jumper fitted on T3 only",4,19.00,76.00,BigTreeTech / Amazon
+4x Toolheads,"Hot-end fan 2510, 24 V axial","Anthead: 1 per tool, on EBB36 FAN2",4,4.00,16.00,GDSTime / AliExpress
+4x Toolheads,"Part-cooling fan 4010, 24 V blower","Anthead: 2 per tool, in parallel on EBB36 FAN1",8,4.00,32.00,GDSTime / AliExpress
+4x Toolheads,Anthead screw set,"Per tool: 4 M3x6 + 12 M3x8 + 5 M3x12 + 2 M3x14 BHCS, 4 M3x8 + 2 M3x28 SHCS, 40 mm of 4x2 mm PTFE (DraftShift Anthead guide, written for the Orbiter 2: the extruder screws differ for the Sherpa Mini)",4,4.00,16.00,McMaster / AliExpress
+Fasteners & Print,"M3 heat-set insert, M3 x 5 x 4","About 300: roughly 200 for the StealthChanger, dock, tophat and Anthead parts (upstream guides) + the Voron set",300,0.06,18.00,Amazon / AliExpress
+Fasteners & Print,M3 / M5 screws and T-nuts,"Voron fastener kit + the screws of the upstream guides; 4 x M2.5x8 for the Pi tray, 2 x M5x10 + T-nuts to mount it",1,45.00,45.00,Amazon / AliExpress
+Fasteners & Print,"ASA / ABS filament, 1 kg","5 kg: the toolchanger, dock, door buffer and tophat parts are 2.2 litres solid; plus the Voron 2.4 printed-part set. No ABS+ for shuttle and backplates",5,22.00,110.00,Polymaker / eSUN
+Fasteners & Print,"TPU filament, 95A","Small roll for the umbilical clips, reliefs and terminators",1,20.00,20.00,Polymaker / eSUN
